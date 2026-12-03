@@ -26,6 +26,7 @@ Repo eksperimen untuk membangun **design system dan materi visual** dengan bantu
 │       ├── Poster Kajian/                 # Template Instagram 1080×1350
 │       ├── Poster Event/                  # Template Instagram 1080×1350
 │       └── Rundown Acara/                 # Template Instagram 1080×1350
+├── assets/binar-fest/                     # Logo (SVG) & animasi logo Binar Fest 2026
 ├── assets/banners/1212-cheesecake/        # Contoh banner (3 art direction)
 └── skills-lock.json                       # Versi skill pihak ketiga
 ```
@@ -110,6 +111,7 @@ Setiap aturan desain baru yang disepakati dicatat di **`Design System Binar.md`*
 
 | Materi | Isi |
 |---|---|
+| [`assets/binar-fest`](assets/binar-fest/) | Logo Binar Fest 2026 (SVG vektor, 3 varian) dan sumber animasi logo 6 detik |
 | [`assets/banners/1212-cheesecake`](assets/banners/1212-cheesecake/) | Banner promo 12.12 cheesecake 1080×1080 dalam 3 art direction: bold type, dark moody, illustrated |
 
 ---
