@@ -13,6 +13,8 @@ binar-fest/
 │   ├── binar-fest-logo-putih.svg    # Untuk latar gelap: Binar dan 2026 putih (transparan)
 │   ├── binar-fest-logo-navy-bg.svg  # Versi putih dengan latar navy
 │   └── *.png                        # Preview
+├── sertifikat/                      # Sertifikat A4 landscape (PNG + PDF siap cetak)
+├── instastory/                      # Frame Instagram Story 1080×1920 dengan jendela foto transparan
 └── logo-animation/                  # Sumber animasi logo (Motion)
     ├── film.json                    # Judul dan skrip film
     └── modules/
@@ -53,3 +55,47 @@ Animasinya diiringi musik ringan (marimba, glockenspiel, dan efek "pop").
 - **MP4 / GIF**: untuk diunggah langsung.
 
 File di `logo-animation/` adalah sumbernya, untuk arsip dan untuk diubah lewat Claude. Folder ini tidak berisi file video.
+
+## Sertifikat
+
+![Sertifikat Binar Fest](sertifikat/preview.png)
+
+Sertifikat **A4 landscape** (297×210 mm):
+- **Panel navy di kiri:** logo Binar Sunnah, logo Binar Fest, dan keterangan acara.
+- **Isi di kanan:** jenis sertifikat, nama santri dengan garis bawah amber, predikat dalam pill navy, dan nama lomba.
+- **Bagian bawah:** dua tanda tangan dan segel bintang.
+
+Cara pakai:
+1. Buka `sertifikat/Sertifikat Binar Fest.html`, lalu ubah objek `DATA`:
+   - `jenis`: `"Penghargaan"` untuk juara, `"Partisipasi"` untuk peserta
+   - `nama`, `predikat` (kosongkan untuk sertifikat partisipasi), `kegiatan`
+   - `kota`, `ttd` (nama dan jabatan penandatangan)
+2. Ekspor:
+   ```bash
+   node export.js sertifikat-nama-santri
+   ```
+   Hasilnya `sertifikat-nama-santri.png` dan `sertifikat-nama-santri.pdf` (A4, siap cetak).
+
+Hasil ekspor berisi nama santri, jadi di-ignore Git dan tidak ikut ter-commit.
+
+## Frame Instastory
+
+| Frame (jendela transparan) | Contoh dengan placeholder |
+|---|---|
+| ![Frame](instastory/frame-binar-fest.png) | ![Preview](instastory/preview.png) |
+
+Frame **1080×1920** (Instagram Story):
+- **Atas:** logo Binar Fest.
+- **Tengah:** jendela foto transparan bersudut membulat, dengan garis tepi amber.
+- **Stiker "Aku ikut Binar Fest!"** di pojok kiri bawah foto.
+- **Bawah:** tagline, tanggal dan tempat, serta pill @binarsunnahschool.
+
+Cara pakai:
+- **Paling mudah:** pakai `instastory/frame-binar-fest.png` di Canva, CapCut, atau aplikasi edit foto. Taruh foto di lapisan bawah dan frame di atasnya. Area fotonya ada di x 60–1020 dan y 400–1580 (960×1180 px).
+- **Lewat skrip:** taruh foto di folder `instastory/`, lalu jalankan:
+  ```bash
+  node export.js foto-kamu.jpg
+  ```
+  Hasilnya `story-binar-fest.png`, siap diunggah ke Story.
+
+Foto dan hasil story di-ignore Git. Untuk foto santri, utamakan foto dari belakang atau samping, dan pastikan sudah ada izin orang tua.

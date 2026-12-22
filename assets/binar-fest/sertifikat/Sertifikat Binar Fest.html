@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Sertifikat Binar Fest 2026</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+/* ============================================================
+   Sertifikat Binar Fest 2026: A4 landscape (297×210 mm), 1754×1240 px
+   Design System Binar. Panel navy kiri (logo Binar Fest), isi di kanan.
+   ============================================================ */
+:root{
+  --binar-navy:#2A3B8B; --binar-amber:#F8A012; --binar-blue:#386BB7; --binar-blue-50:#E3EAF5;
+  --ink:#111111; --text:#333333; --muted:#5D6470; --line:#DDE1E7; --surface:#FFFFFF;
+  --font-display:"Sora",Arial,Helvetica,sans-serif;
+  --font-body:"Manrope",Arial,Helvetica,sans-serif;
+  --star:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);
+}
+@page{size:297mm 210mm;margin:0}
+*{box-sizing:border-box;margin:0}
+body{background:#d9dce1;font-family:var(--font-body);display:flex;justify-content:center;padding:24px}
+@media print{body{background:none;padding:0}}
+.cert{width:1754px;height:1240px;flex:none;position:relative;overflow:hidden;background:var(--surface);display:grid;grid-template-columns:560px minmax(0,1fr)}
+.star{position:absolute;width:var(--s);height:var(--s);background:var(--c,var(--binar-amber));clip-path:var(--star)}
+
+/* Panel kiri */
+.side{position:relative;background:var(--binar-navy);color:#fff;padding:80px 64px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.pattern{position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cpath d='M32 22l2.2 7.8L42 32l-7.8 2.2L32 42l-2.2-7.8L22 32l7.8-2.2z' fill='%23fff'/%3E%3C/svg%3E");background-size:56px 56px;opacity:.07;
+  -webkit-mask-image:linear-gradient(to top,#000,transparent 70%);mask-image:linear-gradient(to top,#000,transparent 70%)}
+.orbit{position:absolute;border-radius:50%;border:2px dashed rgba(255,255,255,.18)}
+.side .lb{position:relative;height:92px;align-self:flex-start;background:#fff;border-radius:24px;padding:14px 18px;display:flex}
+.side .lb img{height:64px}
+.side .fest{position:relative;width:100%}
+.side .sub{position:relative;display:flex;flex-direction:column;gap:10px}
+.side .sub b{font-family:var(--font-display);font-weight:600;font-size:30px;letter-spacing:-.01em}
+.side .sub span{font-size:22px;opacity:.8;line-height:1.5}
+
+/* Isi kanan */
+.main{position:relative;padding:96px 110px 84px;display:flex;flex-direction:column;min-width:0}
+.main .frame{position:absolute;inset:36px;border:3px solid var(--binar-blue-50);border-radius:36px;pointer-events:none}
+.eyebrow{font-size:24px;letter-spacing:.32em;text-transform:uppercase;font-weight:700;color:var(--binar-amber);display:flex;align-items:center;gap:18px}
+.eyebrow::after{content:"";width:60px;height:2px;background:currentColor}
+h1{font-family:var(--font-display);font-weight:600;font-size:96px;letter-spacing:-.03em;color:var(--binar-navy);line-height:1;margin-top:18px}
+.to{font-size:28px;color:var(--muted);margin-top:56px}
+.name{font-family:var(--font-display);font-weight:600;font-size:92px;letter-spacing:-.03em;color:var(--ink);line-height:1.05;margin-top:12px;padding-bottom:18px;border-bottom:4px solid var(--binar-amber);align-self:flex-start;min-width:640px}
+.why{font-size:30px;line-height:1.6;color:var(--text);margin-top:40px;max-width:940px}
+.why .pred{display:inline-block;background:var(--binar-navy);color:#fff;border-radius:999px;padding:8px 26px;font-weight:700;font-size:28px;margin:0 6px;vertical-align:2px;text-box:trim-both cap alphabetic;padding-block:14px}
+.why b{color:var(--binar-navy)}
+.signs{margin-top:auto;display:flex;gap:60px;align-items:flex-end}
+.sign{display:flex;flex-direction:column;gap:6px;min-width:300px}
+.sign .place{font-size:22px;color:var(--muted);margin-bottom:96px}
+.sign .nm{font-family:var(--font-display);font-weight:600;font-size:28px;color:var(--binar-navy);padding-top:12px;border-top:2px solid var(--line)}
+.sign .role{font-size:21px;color:var(--muted)}
+.seal{margin-left:auto;width:160px;height:160px;position:relative;flex:none}
+</style>
+</head>
+<body>
+<!-- ============================================================
+     ISI SERTIFIKAT: ubah nilai di bawah ini saja.
+     jenis    : "Penghargaan" (juara) atau "Partisipasi" (peserta).
+     predikat : kosongkan ("") untuk sertifikat partisipasi.
+     ============================================================ -->
+<script>
+const DATA = {
+  jenis:     "Penghargaan",
+  nama:      "Nama Santri",
+  kalimat:   "atas prestasinya sebagai",
+  predikat:  "Juara 1",
+  kegiatan:  "Lomba Hafalan Doa Harian",
+  acara:     "Binar Fest 2026 · Class Meeting & Pentas Kelas",
+  tanggal:   "21–23 Desember 2026",
+  kota:      "Jakarta, 23 Desember 2026",
+  ttd: [
+    { nama: "Nama Kepala Sekolah", jabatan: "Kepala Sekolah" },
+    { nama: "Nama Ketua Panitia",  jabatan: "Ketua Panitia Binar Fest" }
+  ]
+};
+</script>
+
+<div class="cert" id="cert">
+  <aside class="side">
+    <div class="pattern"></div>
+    <div class="orbit" style="width:520px;height:520px;left:-150px;bottom:-200px"></div>
+    <div class="orbit" style="width:760px;height:760px;left:-270px;bottom:-320px;opacity:.6"></div>
+    <div class="star" style="--s:130px;right:-30px;top:270px"></div>
+    <div class="star" style="--s:34px;left:70px;bottom:300px;--c:#fff;opacity:.5"></div>
+    <span class="lb"><img src="logo-binar.png" alt="Binar Sunnah School"></span>
+    <img class="fest" src="binar-fest-logo-putih.svg" alt="Binar Fest 2026">
+    <div class="sub"><b>Class Meeting &amp; Pentas Kelas</b><span>Binar Sunnah School<br><span id="tgl"></span></span></div>
+  </aside>
+
+  <section class="main">
+    <div class="frame"></div>
+    <span class="eyebrow">Sertifikat</span>
+    <h1 id="jenis"></h1>
+    <p class="to">Diberikan kepada</p>
+    <p class="name" id="nama"></p>
+    <p class="why" id="why"></p>
+    <div class="signs" id="signs"></div>
+  </section>
+</div>
+
+<script>
+const esc = s => String(s).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const $ = id => document.getElementById(id);
+$('jenis').textContent = DATA.jenis;
+$('nama').textContent = DATA.nama;
+$('tgl').textContent = DATA.tanggal;
+$('why').innerHTML = esc(DATA.kalimat) + ' '
+  + (DATA.predikat ? '<span class="pred">' + esc(DATA.predikat) + '</span> ' : '')
+  + '<b>' + esc(DATA.kegiatan) + '</b> dalam ' + esc(DATA.acara) + ', ' + esc(DATA.tanggal) + '.';
+$('signs').innerHTML = DATA.ttd.map((t, i) =>
+  '<div class="sign"><span class="place">' + (i === 0 ? esc(DATA.kota) : '&nbsp;') + '</span>'
+  + '<span class="nm">' + esc(t.nama) + '</span><span class="role">' + esc(t.jabatan) + '</span></div>').join('')
+  + '<svg class="seal" viewBox="0 0 170 170" aria-hidden="true">'
+  + '<circle cx="85" cy="85" r="80" fill="#E3EAF5"/><circle cx="85" cy="85" r="64" fill="none" stroke="#2A3B8B" stroke-width="2" stroke-dasharray="4 6"/>'
+  + '<path d="M85 40l9 31 31 14-31 14-9 31-9-31-31-14 31-14z" fill="#F8A012"/></svg>';
+</script>
+</body>
+</html>

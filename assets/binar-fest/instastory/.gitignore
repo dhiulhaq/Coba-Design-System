@@ -1,0 +1,5 @@
+# Foto dan hasil ekspor tidak di-commit
+*.jpg
+*.jpeg
+*.webp
+story-*.png

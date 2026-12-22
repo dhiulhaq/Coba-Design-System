@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Frame Instastory Binar Fest 2026</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600&family=Manrope:wght@500;600;700;800&display=swap">
+<style>
+/* ============================================================
+   Frame Instastory Binar Fest 2026: 1080×1920 (9:16)
+   Bingkai navy dengan JENDELA FOTO TRANSPARAN di tengah.
+   Ekspor: frame-*.png (transparan, ditumpuk di atas foto)
+   ============================================================ */
+:root{--binar-navy:#2A3B8B;--binar-amber:#F8A012;--binar-blue:#386BB7;--binar-blue-50:#E3EAF5;--ink:#111;
+  --star:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%)}
+*{box-sizing:border-box;margin:0}
+body{background:#8a8f99;display:flex;gap:24px;padding:24px;font-family:Manrope,sans-serif}
+.story{width:1080px;height:1920px;flex:none;position:relative;overflow:hidden}
+/* isi jendela untuk preview (tidak ikut di file frame) */
+.fill{position:absolute;left:60px;top:400px;width:960px;height:1180px;border-radius:56px;overflow:hidden;background:var(--binar-blue-50)}
+.fill img{width:100%;height:100%;object-fit:cover}
+.fill .ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;color:var(--binar-navy);font-weight:700;font-size:34px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cpath d='M32 22l2.2 7.8L42 32l-7.8 2.2L32 42l-2.2-7.8L22 32l7.8-2.2z' fill='%232A3B8B' fill-opacity='.12'/%3E%3C/svg%3E")}
+.fill .ph svg{width:120px;height:120px}
+.frame{position:absolute;inset:0}
+.frame svg.bg{position:absolute;inset:0;width:100%;height:100%}
+.star{position:absolute;width:var(--s);height:var(--s);background:var(--c,var(--binar-amber));clip-path:var(--star)}
+.logo{position:absolute;left:50%;top:44px;transform:translateX(-50%);width:440px}
+.tagline{position:absolute;left:0;right:0;top:1610px;text-align:center;color:#fff;font-family:Sora,sans-serif;font-weight:600;font-size:40px;letter-spacing:-.01em}
+.meta{position:absolute;left:0;right:0;top:1676px;text-align:center;color:#fff;opacity:.8;font-size:28px;font-weight:600}
+.handle{position:absolute;left:50%;bottom:64px;transform:translateX(-50%);background:var(--binar-amber);color:var(--binar-navy);border-radius:999px;padding:18px 34px;font-weight:800;font-size:30px;display:flex;align-items:center;gap:12px;white-space:nowrap}
+.handle svg{width:34px;height:34px}
+.sticker{position:absolute;left:30px;top:1470px;transform:rotate(-7deg);background:#fff;color:var(--binar-navy);border-radius:28px;padding:20px 32px;font-family:Sora,sans-serif;font-weight:600;font-size:40px;letter-spacing:-.01em;box-shadow:0 10px 0 var(--binar-amber);white-space:nowrap}
+.sticker b{color:var(--binar-amber);font-weight:600}
+</style>
+</head>
+<body>
+
+<!-- Varian 1: frame saja (jendela transparan) -->
+<div class="story" id="frame">
+  <div class="frame">
+    <svg class="bg" viewBox="0 0 1080 1920"><path fill="#2A3B8B" fill-rule="evenodd" d="M0 0H1080V1920H0Z M116 400H964A56 56 0 0 1 1020 456V1524A56 56 0 0 1 964 1580H116A56 56 0 0 1 60 1524V456A56 56 0 0 1 116 400Z"/>
+      <g fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2.5" stroke-dasharray="6 12"><circle cx="1080" cy="0" r="330"/><circle cx="1080" cy="0" r="470"/><circle cx="0" cy="1920" r="300"/></g>
+      <rect x="60" y="400" width="960" height="1180" rx="56" fill="none" stroke="#F8A012" stroke-width="6"/>
+    </svg>
+    <img class="logo" src="binar-fest-logo-putih.svg" alt="Binar Fest 2026">
+    <div class="star" style="--s:120px;right:30px;top:330px"></div>
+    <div class="star" style="--s:46px;right:150px;top:300px;--c:#fff;opacity:.7"></div>
+    <div class="star" style="--s:70px;left:24px;top:360px;--c:#fff"></div>
+    <div class="star" style="--s:56px;right:40px;top:1540px;--c:#fff;opacity:.8"></div>
+    <div class="sticker">Aku ikut <b>Binar Fest!</b></div>
+    <div class="tagline">Class Meeting &amp; Pentas Kelas</div>
+    <div class="meta">21–23 Desember 2026 · Binar Sunnah School</div>
+    <div class="handle"><svg viewBox="0 0 24 24" fill="none" stroke="#2A3B8B" stroke-width="2.2" stroke-linecap="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="#2A3B8B"/></svg>@binarsunnahschool</div>
+  </div>
+</div>
+
+<!-- Varian 2: preview dengan placeholder foto (untuk README) -->
+<div class="story" id="preview">
+  <div class="fill" id="fill"><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="#2A3B8B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="M21 16l-5-5-8 8"/></svg>Foto kamu di sini</div></div>
+</div>
+
+<script>
+// salin frame ke preview supaya tampilannya sama
+const pv = document.getElementById('preview');
+pv.appendChild(document.querySelector('#frame .frame').cloneNode(true));
+// ?foto=nama-file.jpg untuk mengisi jendela dengan foto (opsional)
+const f = new URLSearchParams(location.search).get('foto');
+if (f) document.getElementById('fill').innerHTML = '<img src="' + f.replace(/[^\w.\-\/]/g,'') + '" alt="">';
+</script>
+</body>
+</html>
