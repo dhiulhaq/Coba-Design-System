@@ -60,16 +60,17 @@ File di `logo-animation/` adalah sumbernya, untuk arsip dan untuk diubah lewat C
 
 ![Sertifikat Binar Fest](sertifikat/preview.png)
 
-Sertifikat **A4 landscape** (297×210 mm):
-- **Panel navy di kiri:** logo Binar Sunnah, logo Binar Fest, dan keterangan acara.
-- **Isi di kanan:** jenis sertifikat, nama santri dengan garis bawah amber, predikat dalam pill navy, dan nama lomba.
-- **Bagian bawah:** dua tanda tangan dan segel bintang.
+Sertifikat **A4 landscape** (297×210 mm), dibangun ulang dari desain **Sertifikat Tahfidz** Binar Sunnah (dari Illustrator) dengan ukuran yang sama persis:
+- **Bingkai:** bingkai navy, bintang amber di keempat sudut, panel putih bersudut membulat dengan garis amber tipis, dan badge logo Binar Sunnah di tengah bawah.
+- **Logo Binar Fest** di atas judul.
+- **Isi:** judul melengkung, nomor sertifikat dalam pill amber, nama santri berwarna amber miring, kalimat isi, dan dua tanda tangan.
+- **Font:** Poppins, sama dengan sertifikat aslinya.
 
 Cara pakai:
 1. Buka `sertifikat/Sertifikat Binar Fest.html`, lalu ubah objek `DATA`:
-   - `jenis`: `"Penghargaan"` untuk juara, `"Partisipasi"` untuk peserta
-   - `nama`, `predikat` (kosongkan untuk sertifikat partisipasi), `kegiatan`
-   - `kota`, `ttd` (nama dan jabatan penandatangan)
+   - `judul`, `nomor`, `nama`
+   - `isi`: kalimat prestasi, misalnya juara berapa dan lomba apa
+   - `ttdKiri` dan `ttdKanan`: jabatan dan nama penandatangan
 2. Ekspor:
    ```bash
    node export.js sertifikat-nama-santri
