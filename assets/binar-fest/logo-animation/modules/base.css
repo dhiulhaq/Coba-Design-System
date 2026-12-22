@@ -1,0 +1,4 @@
+#stage { --ground:#FFF8EE; --main:#10267C; --second:#0B1A56; --accent:#EDA024; color:var(--second); font-family:var(--sans, system-ui, sans-serif) }
+.ground { position:absolute; inset:0 }
+.art { position:absolute; inset:0; width:100%; height:100%; overflow:visible }
+#stage { --dust:color-mix(in srgb, var(--accent) 70%, var(--ground)); --ink-soft:color-mix(in srgb, var(--main) 55%, var(--ground)) }

@@ -1,0 +1,51 @@
+{
+  "v": 1,
+  "stage": "final",
+  "lang": "en",
+  "look": "Spark and bounce: The star sparks, rays flash, letters bounce in one by one. Plain. An overlay on a transparent background.",
+  "palettes": [
+    [
+      "#FFF8EE",
+      "#10267C",
+      "#0B1A56",
+      "#EDA024"
+    ],
+    [
+      "#FFFFFF",
+      "#0A5BA8",
+      "#2E2F33",
+      "#A9C8E8"
+    ],
+    [
+      "#F9F9F0",
+      "#FFD733",
+      "#1E1E1E",
+      "#7FC0FB"
+    ],
+    [
+      "#0E1430",
+      "#EDA024",
+      "#F7F3E8",
+      "#5BC0EB"
+    ]
+  ],
+  "theirs": 1,
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "background": "transparent",
+  "fonts": {
+    "sans": {
+      "family": "Inter",
+      "or": "instrument-sans"
+    }
+  },
+  "scenes": [
+    {
+      "id": "reveal",
+      "name": "Logo reveal",
+      "dur": 6,
+      "desc": "On a transparent background an orange star twinkles large in the middle, then arcs into place above the i; the navy letters of Binar drop in one by one, orange Fest pops up beneath, 2026 rises in, and three short light rays shoot out above the star as small sparkles drift around the logo."
+    }
+  ]
+}
